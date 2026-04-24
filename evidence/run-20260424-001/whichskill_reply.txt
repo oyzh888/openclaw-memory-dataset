@@ -1,0 +1,43 @@
+最匹配的是：
+
+skills/pipeline/competitor-analyst
+
+因为 “AI 客服 SaaS” 这类任务通常最像：
+
+• 竞品梳理
+• 市场地图
+• 产品对比
+• 差异点总结
+• 机会点提炼
+
+如果你接下来要做的是完整报告，通常会串成这条 pipeline：
+
+1. evidence-collector
+收集来源、事实、网页证据
+2. competitor-analyst
+做竞品格局、玩家分类、对比矩阵
+3. insight-analyst
+提炼市场趋势、结构性判断、用户需求变化
+4. strategy-planner
+输出机会点、切入策略、打法建议
+5. methodology-writer
+补方法说明、假设边界、研究范围
+6. pdf-renderer
+生成 PDF
+7. quality-reviewer
+质检
+
+如果只选一个
+
+就选：
+competitor-analyst
+
+如果你要的是“AI客服 SaaS 市场研究报告”
+
+更准确地说是：
+
+• 主 skill: competitor-analyst
+• 配套 skill: evidence-collector + insight-analyst + strategy-planner
+
+如果你愿意，我下一条可以直接告诉你：
+“AI客服 SaaS 这个题目，应该怎么走完整 7-step workflow”。
